@@ -42,7 +42,7 @@ export default function HomePage() {
               name: "Lal Agni – Mirch Powder",
               price: "On inquiry",
               description: "Deep crimson mirch powder with warm heat, packed fresh in 250 g.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1798786201929-r6hicvec.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1798787284091-he4lof70.png",
               imageAlt: "Lal Agni – Mirch Powder",
               href: "#contact-visit-arch"
             },
@@ -50,7 +50,7 @@ export default function HomePage() {
               name: "Swarna – Haldi Powder",
               price: "On inquiry",
               description: "Luminous golden haldi powder with earthy aroma, 250 g, 0% dyes.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1798786216457-snh75t2z.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1798787516906-vpcdz3v8.png",
               imageAlt: "Swarna – Haldi Powder",
               href: "#contact-visit-arch"
             },
@@ -58,7 +58,7 @@ export default function HomePage() {
               name: "Dhuni – Dhaniya Powder",
               price: "On inquiry",
               description: "Fragrant dhaniya powder with warm citrus notes, 250 g, 0% fillers.",
-              imageSrc: "https://img.b2bpic.net/free-photo/indian-spice-heap-coriander-powder-dhaniya-powder-chinese-parsley-dried-seeds-selective-focus_466689-75823.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NdPxEtZ2hEMUp9VxodqhAtbwvo/uploaded-1798787572389-4kp6ubr3.png",
               imageAlt: "Indian spice Heap of Coriander powder or Dhaniya Powder or Chinese parsley dried seeds, selective focus",
               href: "#contact-visit-arch"
             }
